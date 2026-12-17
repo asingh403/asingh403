@@ -2,7 +2,7 @@
 
 # Hi, I'm Ashutosh Singh 👋
 
-### I break software before your users do.
+<!-- ### I break software before your users do.  -->
 
 **QA Architect** · Playwright · Selenium · CI/CD · Bangalore, IN
 
@@ -11,7 +11,7 @@
 [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/asingh403)
 [![StackOverflow](https://img.shields.io/badge/Stack_Overflow-F48024?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/8082755/ashutosh-singh)
 
-🟢 **Open to consulting & full-time** · 📍 Bangalore, India
+<!-- 🟢 **Open to consulting & full-time** · --> 📍 Bangalore, India
 
 ![Profile views](https://komarev.com/ghpvc/?username=asingh403&style=flat-square&color=2F80ED&label=Profile+views)
 
